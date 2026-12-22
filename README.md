@@ -42,8 +42,6 @@ Edit `config/params.sh` to adjust trimming and alignment parameters.
 - Reference genome in FASTA format
 - Gene annotation in GTF format
 
-> **Note:** The download URLs in Step 2 of the script are internal to TH Deggendorf (practical session data). Replace them with your own data files.
-
 ---
 
 ## Output
